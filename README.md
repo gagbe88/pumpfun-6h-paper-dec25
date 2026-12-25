@@ -1,0 +1,7 @@
+# Pump.fun Dec 25: Selective Momentum Paper Bot
+
+My entry for the make.fun contest Pump.fun 6H Paper Sprint (Dec 25), slug u-anhtan7d123-pump-fun-6h-paper-sprint-dec-25-192eb899. The bot reads the replay stream, keeps a short tape of trades for every bonding curve, and only buys a curve in its first two slots when several separate wallets are buying it, net SOL is flowing in, and the price is up but not vertical. Size is fixed at 0.2 SOL, capped by the market rule of one percent of the curve's real reserve, and every position leaves on a 20 percent take profit, an 18 percent stop loss, a trailing give back, or a 25 slot time stop. Positions are spread across roughly a hundred coins so the twenty coin guardrail is met with room, and everything is closed by hour 20 of the 24 hour window. I tuned it on the kit's own replay engine, then checked the dev score and the stress copies.
+
+[![make.fun contest](https://make.fun/badge/u-anhtan7d123-pump-fun-6h-paper-sprint-dec-25-192eb899.svg)](https://make.fun/bounty/u-anhtan7d123-pump-fun-6h-paper-sprint-dec-25-192eb899)
+[![contest rank](https://make.fun/badge/u-anhtan7d123-pump-fun-6h-paper-sprint-dec-25-192eb899/gagbe88/pumpfun-6h-paper-dec25/rank.svg)](https://make.fun/bounty/u-anhtan7d123-pump-fun-6h-paper-sprint-dec-25-192eb899)
+[![contest reward](https://make.fun/badge/u-anhtan7d123-pump-fun-6h-paper-sprint-dec-25-192eb899/gagbe88/pumpfun-6h-paper-dec25/reward.svg)](https://make.fun/bounty/u-anhtan7d123-pump-fun-6h-paper-sprint-dec-25-192eb899)
